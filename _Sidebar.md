@@ -1,0 +1,1 @@
+* [README](https://github.com/pim-barry/jscolors/blob/master/README.md)
